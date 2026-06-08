@@ -35,14 +35,14 @@ void printDict(t_list *dict);
 int binary_search(char **word_array, char *word, int array_length);
 
 int main(int argc, char **argv) {
-  int result, arr_len, search_result;
-  t_list *dict = malloc(sizeof(t_list));
-  char input[TXT_LEN];
-
   if (argc != 2) {
     fprintf(stderr, "Invalid arguments. File name needed with word list.\n");
     return ERR_ARG_COUNT;
   }
+
+  int result, arr_len, search_result;
+  t_list *dict = malloc(sizeof(t_list));
+  char input[TXT_LEN];
 
   if (dict == NULL) {
     fprintf(stderr, "Unable to allocate memory for dictionary.\n");
